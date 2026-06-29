@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "skills": {
+    "infrahub-auditing-repo": {
+      "source": "opsmill/infrahub-skills",
+      "sourceType": "github",
+      "computedHash": "18a92d3a36b1ff92c4ec923acaac5e3b7008320cffdf31485041b0145f9ab141"
+    },
+    "infrahub-common": {
+      "source": "opsmill/infrahub-skills",
+      "sourceType": "github",
+      "computedHash": "ec1a1d22a8a8fa2b253c9d7afbe294023f867d75d8a04d6b418fa4b5e54168de"
+    },
+    "infrahub-managing-checks": {
+      "source": "opsmill/infrahub-skills",
+      "sourceType": "github",
+      "computedHash": "afed6153be8b7917f9cd0d2ca499294a45f8f16d0db17d0e396c59cec8e427f4"
+    },
+    "infrahub-managing-generators": {
+      "source": "opsmill/infrahub-skills",
+      "sourceType": "github",
+      "computedHash": "2d2ef936cf4d8879d2ec71216c6ddbcf5f9cff112484cbf2924b3811a91f08d6"
+    },
+    "infrahub-managing-menus": {
+      "source": "opsmill/infrahub-skills",
+      "sourceType": "github",
+      "computedHash": "3c188316f77ef28b13ae0a896b71ce7f4309024bb0b882bb8d736ee5181df7be"
+    },
+    "infrahub-managing-objects": {
+      "source": "opsmill/infrahub-skills",
+      "sourceType": "github",
+      "computedHash": "4885184c5db08702e85670aa569efe98cdaf7c81f850b6eeef0d13b4a586e88b"
+    },
+    "infrahub-managing-schemas": {
+      "source": "opsmill/infrahub-skills",
+      "sourceType": "github",
+      "computedHash": "61b4c701b15be67f4558982af0f90b99da35477024323cafccdedbaebc88a028"
+    },
+    "infrahub-managing-transforms": {
+      "source": "opsmill/infrahub-skills",
+      "sourceType": "github",
+      "computedHash": "ad11ac41851b9356ba68960188d6fd18f536d8608f1dfa11288d5bf42bbdf9e5"
+    }
+  }
+}
