@@ -1,0 +1,22 @@
+generators/generate_rack.py
+  s_8aaf9064a348d1::t_32be8b6f49fb07 63-69
+tests/unit/test_rack_generator.py
+  s_8aaf9064a348d1::t_1b53975ab1a747 64
+  s_8aaf9064a348d1::t_82819f55c241d6 1-63,65
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.8",
+  "base_commit_sha": "bb5f5086ec6ff2d099cd1cfd5fda20255c38ca93",
+  "prompts": {},
+  "sessions": {
+    "s_8aaf9064a348d1": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "824f976e-5e55-4bf9-a8ff-57f02e57bf2a",
+        "model": "claude-opus-4-8"
+      },
+      "human_author": "Benoit Kohler <Kohler.benoit@bearchitek.com>"
+    }
+  }
+}
